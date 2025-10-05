@@ -1,0 +1,12 @@
+Professional Experience
+
+Hibiscus Neotech	       Noida, UP
+Developer - I	August 2025 – Present
+●	Improved system performance by 40% and reduced infrastructure costs by 30% by running multiple crawlers in parallel using AWS ECS.
+●	Designed and deployed scalable Docker and Kubernetes containers, enabling seamless orchestration and faster deployments.
+●	Built a cloud pipeline that automated testing and hosting, cutting release time by 25%.
+●	Developed a chatbot using RAG with AWS Bedrock and integrated DynamoDB with caching, boosting data retrieval speed by 35%, while also working on the backend with Django to deliver robust APIs and services.
+OpenText 	Bengaluru, India
+Software Engineer	Sept 2024 – May 2025
+●	Engaged in design reviews to refine test plans and cases, while also creating and executing automated tests for functionality, scale, and performance. Collaborating with developers to integrate testing methodologies into automation workflows for newly added features in the End Point Management product.
+
