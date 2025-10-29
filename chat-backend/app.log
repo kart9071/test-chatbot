@@ -1,0 +1,64 @@
+2025-10-18 12:07:32,000 [WARNING]  * Debugger is active!
+2025-10-18 12:07:32,006 [INFO]  * Debugger PIN: 458-822-663
+2025-10-18 12:08:00,422 [INFO]  * Detected change in 'C:\\Users\\karth\\OneDrive\\Desktop\\AI Assistant Personal\\chat-backend\\app.py', reloading
+2025-10-18 12:08:00,904 [WARNING]  * Debugger is active!
+2025-10-18 12:08:00,911 [INFO]  * Debugger PIN: 458-822-663
+2025-10-18 12:10:41,349 [INFO]  * Detected change in 'C:\\Users\\karth\\OneDrive\\Desktop\\AI Assistant Personal\\chat-backend\\app.py', reloading
+2025-10-18 12:10:41,853 [WARNING]  * Debugger is active!
+2025-10-18 12:10:41,859 [INFO]  * Debugger PIN: 458-822-663
+2025-10-18 12:10:57,198 [INFO] 127.0.0.1 - - [18/Oct/2025 12:10:57] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 12:10:57,518 [DEBUG] got the user query 
+2025-10-18 12:10:57,518 [DEBUG] got the session id e957bae8-12ba-4ab9-be30-fd20c8edf680
+2025-10-18 12:10:57,524 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-18 12:10:58,434 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 500 31
+2025-10-18 12:10:58,436 [INFO] 127.0.0.1 - - [18/Oct/2025 12:10:58] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2025-10-18 12:14:43,743 [INFO]  * Detected change in 'C:\\Users\\karth\\OneDrive\\Desktop\\AI Assistant Personal\\chat-backend\\app.py', reloading
+2025-10-18 12:14:44,361 [WARNING]  * Debugger is active!
+2025-10-18 12:14:44,367 [INFO]  * Debugger PIN: 458-822-663
+2025-10-18 12:14:56,748 [INFO] 127.0.0.1 - - [18/Oct/2025 12:14:56] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 12:14:57,057 [DEBUG] got the user query what is the name of karthik mother
+2025-10-18 12:14:57,057 [DEBUG] got the session id e957bae8-12ba-4ab9-be30-fd20c8edf680
+2025-10-18 12:14:57,064 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-18 12:14:59,716 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 200 160
+2025-10-18 12:14:59,718 [INFO] 127.0.0.1 - - [18/Oct/2025 12:14:59] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 12:15:19,394 [INFO] 127.0.0.1 - - [18/Oct/2025 12:15:19] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 12:15:19,705 [DEBUG] got the user query what are the skills are there for karthik shetty
+2025-10-18 12:15:19,705 [DEBUG] got the session id e957bae8-12ba-4ab9-be30-fd20c8edf680
+2025-10-18 12:15:19,707 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-18 12:15:29,249 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 200 None
+2025-10-18 12:15:29,251 [INFO] 127.0.0.1 - - [18/Oct/2025 12:15:29] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 16:38:59,382 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-10-18 16:38:59,382 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 16:38:59,387 [INFO]  * Restarting with stat
+2025-10-18 16:39:00,106 [WARNING]  * Debugger is active!
+2025-10-18 16:39:00,121 [INFO]  * Debugger PIN: 458-822-663
+2025-10-18 16:39:07,636 [INFO] 127.0.0.1 - - [18/Oct/2025 16:39:07] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 16:39:07,958 [DEBUG] got the user query what is the age of karthik shetty
+2025-10-18 16:39:07,959 [DEBUG] got the session id e957bae8-12ba-4ab9-be30-fd20c8edf680
+2025-10-18 16:39:07,968 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-18 16:39:18,058 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 200 224
+2025-10-18 16:39:18,061 [INFO] 127.0.0.1 - - [18/Oct/2025 16:39:18] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 16:39:32,535 [INFO] 127.0.0.1 - - [18/Oct/2025 16:39:32] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 16:39:32,846 [DEBUG] got the user query what is the date of birth of karthik shetty
+2025-10-18 16:39:32,846 [DEBUG] got the session id e957bae8-12ba-4ab9-be30-fd20c8edf680
+2025-10-18 16:39:32,848 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-18 16:39:35,040 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 200 78
+2025-10-18 16:39:35,042 [INFO] 127.0.0.1 - - [18/Oct/2025 16:39:35] "POST /api/chat HTTP/1.1" 200 -
+2025-10-29 23:19:10,334 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-10-29 23:19:10,337 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-29 23:19:10,346 [INFO]  * Restarting with stat
+2025-10-29 23:19:11,691 [WARNING]  * Debugger is active!
+2025-10-29 23:19:11,715 [INFO]  * Debugger PIN: 458-822-663
+2025-10-29 23:19:29,418 [INFO] 127.0.0.1 - - [29/Oct/2025 23:19:29] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-29 23:19:29,739 [DEBUG] got the user query give me the details on karthik shetty
+2025-10-29 23:19:29,740 [DEBUG] got the session id 89092444-db29-4427-ab0c-d9bd1c6dc7ea
+2025-10-29 23:19:29,754 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-29 23:19:44,775 [INFO] 127.0.0.1 - - [29/Oct/2025 23:19:44] "[35m[1mPOST /api/chat HTTP/1.1[0m" 500 -
+2025-10-29 23:20:31,098 [INFO] 127.0.0.1 - - [29/Oct/2025 23:20:31] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-29 23:20:31,408 [DEBUG] got the user query give me the details on karthik shetty
+2025-10-29 23:20:31,409 [DEBUG] got the session id 89092444-db29-4427-ab0c-d9bd1c6dc7ea
+2025-10-29 23:20:31,412 [DEBUG] Starting new HTTP connection (1): localhost:5678
+2025-10-29 23:20:39,464 [DEBUG] http://localhost:5678 "POST /webhook/8a455308-728b-4bf0-ac31-b58605f11ba8/chat HTTP/1.1" 200 None
+2025-10-29 23:20:39,471 [INFO] 127.0.0.1 - - [29/Oct/2025 23:20:39] "POST /api/chat HTTP/1.1" 200 -
