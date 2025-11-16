@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 import Chatbot from "./Chatbot";
-import profilePhoto from "./assets/profile.jpg"; // place your photo in src/assets/profile.jpg
+import profilePhoto from "./assets/profile.jpg";
 
 function App() {
   const [showChat, setShowChat] = useState(false);
@@ -103,12 +103,13 @@ function App() {
       <button
         className="chat-toggle-btn"
         onClick={() => setShowChat((prev) => !prev)}
+        aria-label="Toggle chat"
       >
-        {showChat ? "Close Chat" : "💬 Chat with AI"}
+        Ask chat💬
       </button>
 
       {/* ---------- CHAT INTERFACE ---------- */}
-      {showChat && <Chatbot />}
+      {showChat && <Chatbot onClose={() => setShowChat(false)} />}
     </div>
   );
 }
